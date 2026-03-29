@@ -1,0 +1,14 @@
+*Netlist Lab
+* khai bao
+V1 6 0 5V
+RPOT1 6 1 {Rpot}
+R1 1 2 1k
+R2 1 2 1k
+R3 2 3 1k
+R4 3 4 1k
+R5 2 4 3k
+RPOT2 2 5 4k
+R6 5 4 4.7k
+R7 4 0 3k
+.step param Rpot 1k 5k 0.5
+.op

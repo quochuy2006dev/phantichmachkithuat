@@ -1,0 +1,17 @@
+
+V1 1 0 3.3
+R8 1 2 1k
+R9 2 3 2k
+R_POT3 3 4 2k
+R10 3 5 4.7k
+R_POT4 4 5 {Rpot}
+R12 4 0 4.7k
+R11 5 0 4.7k
+
+* Thiết lập tham số và mô phỏng
+.param Rpot=1k
+.step param Rpot 1k 5k 0.25k
+
+.op
+
+.end

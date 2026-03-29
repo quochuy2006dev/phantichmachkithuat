@@ -1,0 +1,24 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\UIT\HocKy4\phân tích mạch kĩ thuật\thực hành phân tích mạnh kĩ thuật\lab\Draft1.net
+Start Time: Mon Mar 23 22:59:55 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n007 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.146 seconds.
+
+Files loaded:
+D:\UIT\HocKy4\phân tích mạch kĩ thuật\thực hành phân tích mạnh kĩ thuật\lab\Draft1.net
+
